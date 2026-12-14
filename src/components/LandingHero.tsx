@@ -111,15 +111,19 @@ export default function LandingHero() {
           className="hero-portrait-wrap"
         >
           <div className="hero-portrait-frame">
-            <img
-              src={profile.portrait}
-              alt={`${profile.name} — ${profile.role} portrait`}
-              className="hero-portrait-img"
-              width={448}
-              height={551}
-              fetchPriority="high"
-              decoding="async"
-            />
+            <picture>
+              <source srcSet={profile.portraitAvif} type="image/avif" />
+              <source srcSet={profile.portraitWebp} type="image/webp" />
+              <img
+                src={profile.portrait}
+                alt={`${profile.name} — ${profile.role} portrait`}
+                className="hero-portrait-img"
+                width={448}
+                height={551}
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
             {/* Targeted CSS halftone dot overlay on portrait shadow zones */}
             <div className="hero-portrait-halftone" aria-hidden="true" />
             {/* Smooth bottom & edge vignette so portrait merges naturally into the mountain horizon */}

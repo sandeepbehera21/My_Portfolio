@@ -14,8 +14,10 @@ export const profile = {
   email: 'beherasandeepkumar21@gmail.com',
   phone: '+91 93373 33525',
   phoneHref: 'tel:+919337333525',
-  resume: '/SANDEEP_AUG_BBSR_update.pdf',
-  portrait: '/portrait/Screenshot%202025-10-08%20122351.png',
+  resume: '/Sandeep-Behera-Resume.pdf',
+  portrait: '/portrait/sandeep-portrait.png',
+  portraitWebp: '/portrait/sandeep-portrait.webp',
+  portraitAvif: '/portrait/sandeep-portrait.avif',
   socials: {
     github: 'https://github.com/sandeepbehera21',
     linkedin: 'https://www.linkedin.com/in/sandeep2333',
@@ -136,15 +138,17 @@ export const skillCategories: SkillCategory[] = [
 ]
 
 export const heroStats = [
-  { value: '40%', label: 'Faster API responses' },
-  { value: '3', label: 'Shipped projects' },
-  { value: '3', label: 'Internships & programmes' },
+  { value: '<100ms', label: 'Cached API latency' },
+  { value: '24+', label: 'Emission factors modelled' },
+  { value: '70+', label: 'Languages shipped' },
 ]
 
 export type Project = {
   name: string
   tagline: string
   desc: string
+  role?: string
+  period?: string
   problem: string
   approach: string[]
   impact: string[]
@@ -159,6 +163,8 @@ export const projects: Project[] = [
     name: 'Carbon Tracker Full-Stack PWA',
     tagline: 'Real-time carbon accounting & ESG analytics platform',
     desc: 'Automated carbon tracking, time-series ESG analytics, and Gemini AI sustainability insights.',
+    role: 'Full-Stack Engineer',
+    period: 'Aug 2026 – Oct 2026',
     problem:
       'Teams and individuals lack a unified tool to track daily CO2e across transport, energy, and diet without manual spreadsheets.',
     approach: [
@@ -169,6 +175,11 @@ export const projects: Project[] = [
     impact: [
       'Real-time kg CO2e tracking with gamified streaks, badges, and peer leaderboards.',
       'Automated multi-tenant CSR / ESG reporting with zero manual spreadsheet rollups.',
+    ],
+    metrics: [
+      { value: '24+', label: 'Emission factors' },
+      { value: '<100ms', label: 'Cached reads' },
+      { value: '70+', label: 'Languages' },
     ],
     stack: ['Spring Boot 3', 'Java 17', 'React 18 PWA', 'MySQL', 'Redis', 'JWT + OAuth2', 'Gemini AI'],
     links: [
@@ -183,6 +194,8 @@ export const projects: Project[] = [
     name: 'MindEase — Mental Health Platform',
     tagline: 'Privacy-first telehealth with on-device emotion AI',
     desc: 'HIPAA-conscious mental health portal with edge emotion AI, encrypted notes, and WebRTC video.',
+    role: 'Full-Stack & ML Engineer',
+    period: '2025',
     problem:
       'Cloud video processing raises privacy and latency risks in telehealth, while patient self-care tools stay siloed from clinicians.',
     approach: [
@@ -193,6 +206,11 @@ export const projects: Project[] = [
     impact: [
       '100% client-side video privacy with zero external video streaming overhead.',
       'Sub-50ms 60 FPS local inference backed by an immutable clinician consent log.',
+    ],
+    metrics: [
+      { value: '60', label: 'FPS inference' },
+      { value: '0', label: 'Frames sent to cloud' },
+      { value: 'AES-256', label: 'Note encryption' },
     ],
     stack: ['FastAPI', 'React.js', 'Python', 'ONNX / WASM', 'WebRTC', 'AES-256', 'Docker'],
     links: [
@@ -211,6 +229,8 @@ export const projects: Project[] = [
     name: 'Craft Connect MERN',
     tagline: 'AI storytelling on a cloud-native artisan marketplace',
     desc: 'Cloud-native marketplace connecting traditional artisans with global buyers using Gemini AI storytelling.',
+    role: 'MERN Developer',
+    period: '2025',
     problem:
       'Local artisans have authentic craft stories but lack copywriting tools and digital reach beyond local markets.',
     approach: [
@@ -221,6 +241,10 @@ export const projects: Project[] = [
     impact: [
       'Eliminates the copywriting barrier for non-technical artisans.',
       'Live, autoscaled production deployment on Google Cloud.',
+    ],
+    metrics: [
+      { value: '100%', label: 'Stateless API layer' },
+      { value: '<50ms', label: 'Indexed queries' },
     ],
     stack: ['Node.js', 'Express', 'MongoDB', 'JWT', 'Google Cloud', 'Gemini API', 'React.js'],
     links: [

@@ -111,10 +111,22 @@ export default function Projects() {
                     </svg>
                   </div>
                   <div>
-                    <div className="flex items-center gap-2 mb-1">
+                    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 mb-1">
                       <span className="text-xs font-mono font-semibold text-lime">
                         0{i + 1} // CASE STUDY
                       </span>
+                      {p.role && (
+                        <>
+                          <span className="text-faint-c text-[11px] font-mono" aria-hidden="true">·</span>
+                          <span className="text-[11px] font-mono text-muted-c">{p.role}</span>
+                        </>
+                      )}
+                      {p.period && (
+                        <>
+                          <span className="text-faint-c text-[11px] font-mono" aria-hidden="true">·</span>
+                          <span className="text-[11px] font-mono text-muted-c">{p.period}</span>
+                        </>
+                      )}
                     </div>
                     <h3
                       className="font-display font-bold text-strong text-xl sm:text-2xl lg:text-3xl tracking-tight group-hover:text-lime transition-colors"
